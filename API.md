@@ -153,3 +153,63 @@
    "color": "color"
 }
 ```
+
+## Eliminar User
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/users/
+**DELETE**
+
+``` json
+{
+   
+}
+```
+
+## Eliminar Team
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/teams/
+**DELETE**
+
+``` json
+{
+   
+}
+```
+
+## Eliminar Integrante Team
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/teams/
+**DELETE**
+
+``` json
+{
+   
+}
+```
+
+## Eliminar Task
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/tasks/
+**DELETE**
+
+``` json
+{
+   
+}
+```
+
+## Eliminar Project
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/projects/
+**DELETE**
+
+``` json
+{
+   
+}
+```
+
+## Eliminar Label
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/labels/
+**DELETE**
+
+``` json
+{
+   
+}
+```
