@@ -3,7 +3,7 @@
 ***
 
 ## Agregar User
-**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/sign-up
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/users/sign-up
 **POST**
 
 ``` json
@@ -17,7 +17,7 @@
 ```
 
 ## Agregar Team
-**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/create
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/teams/create
 **POST**
 
 ``` json
@@ -29,7 +29,7 @@
 - El array integrants no se envian datos porque los obtiene del token
 
 ## Agregar task
-**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/tasks/
 **POST**
 
 ``` json
@@ -47,7 +47,7 @@
 - El campo taskOwner Es de tipo user.
 
 ## Agregar Project
-**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/projects/
 **POST**
 
 ``` json
@@ -63,7 +63,7 @@
 - El array files se inicializa como vació.
 
 ## Agregar Label
-**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/labels/
 **POST**
 
 ``` json
