@@ -47,6 +47,7 @@ var userSchema = Schema({
        developerTeam: { type: Schema.Types.ObjectId, ref: 'team' },
        files: []
     });
+```
 
 # Label
 ```typescript
