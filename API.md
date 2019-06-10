@@ -72,3 +72,20 @@
   "color": "color"
 }
 ```
+
+
+## Obtener Task
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/tasks/
+**GET**
+
+
+## Obtener Project
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/projects/
+**POST**
+
+``` json
+{
+  
+}
+```
+
