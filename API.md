@@ -77,11 +77,15 @@
 ## Obtener Task
 **Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/tasks/
 **GET**
-
+``` json
+{
+  
+}
+```
 
 ## Obtener Project
 **Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/projects/
-**POST**
+**GET**
 
 ``` json
 {
@@ -89,3 +93,63 @@
 }
 ```
 
+## Editar User
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/users/
+**PUT**
+
+``` json
+{
+  "name": "nombre usuario",
+  "username": "username",
+  "email": "email",
+  "image": "none"  
+}
+```
+
+## Editar Team
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/teams/
+**PUT**
+
+``` json
+{
+   "name": "name"
+}
+```
+
+## Editar Task
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/tasks/
+**PUT**
+
+``` json
+{
+   "name": "nombre",
+   "description": "descripcion",
+   "deadline": "Es de tipo fecha",  
+   "taskOwner": "[{ type: Schema.Types.ObjectId, ref: 'user' }]",
+   "status": "String",
+   "progress": "Number"
+}
+```
+## Editar Project
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/projects/
+**PUT**
+
+``` json
+{
+   "name": "String",
+   "description": "String",
+   "developerTeam": "{ type: Schema.Types.ObjectId, ref: 'team' }",
+   "files": "[]"
+}
+```
+
+## Editar Label
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/labels/
+**PUT**
+
+``` json
+{
+   "name": "name",
+   "color": "color"
+}
+```
