@@ -2,72 +2,79 @@
 
 ***
 
-## Agregar Partido
-**Endpoint:** https://tx5w1rhijb.execute-api.us-east-1.amazonaws.com/dev/agregar-partido
+## Agregar User
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/sign-up
 **POST**
 
 ``` json
 {
-  "nombre": "nombre candidato",
-  "imagen": "none"
+  "name": "nombre usuario",
+  "username": "username",
+  "email": "email",
+  "password": "password",
+  "image": "none"
 }
 ```
 
-- El valor de la imagen es 'none' si no se provee, de lo contrario se debera de usar S3 y se mandara el nombre/ruta
-- Por defecto el array de candidatos se inicia vacio ([ ])
-
-## Agregar usuario
-**Endpoint:** https://4na0x4lbag.execute-api.us-east-1.amazonaws.com/dev/agregar-usuario
+## Agregar Team
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/create
 **POST**
 
 ``` json
 {
-  "nombre": "nombre candidato",
-  "correo": "este es primaria",
-  "password": "ULTRA_SECRETO"
+  "name": "name"
 }
 ```
+- El campo teamManager se obtiene del id del usuario logeado
+- El array integrants no se envian datos porque los obtiene del token
 
-- Se debera de usar bcrypt, quedamos a testeo
-
-## Agregar Promesa
-**Endpoint:** https://qpx8rw5rf9.execute-api.us-east-1.amazonaws.com/dev/agregar-promesa
+## Agregar task
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/
 **POST**
 
 ``` json
 {
-  "nombre": "nombre",
-  "candidato": "candidato",
-  "titulo": "titulo",
-  "descripcion": "descripcion",
-  "avance": 12,
-  "categoria": "categoria",
-  "evidencia": "evidencia"
+  "name": "nombre",
+  "description": "descripcion",
+  "deadline": "Es de tipo fecha",  
+  "taskOwner": "[{ type: Schema.Types.ObjectId, ref: 'user' }]",
+  "status": "String",
+  "progress": "Number"
 }
 ```
 
-- Algún detalle lo comentamos
+- El campo status se envía de forma automática desde el backend.
+- El campo taskOwner Es de tipo user.
 
-## Agregar Candidato
-**Endpoint:** https://xg6zjcp8dh.execute-api.us-east-1.amazonaws.com/dev/agregar-candidatos
-**PUT**
+## Agregar Project
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/
+**POST**
 
 ``` json
 {
-  "nombrePartido": "Humanista",
-  "nombre": "CandidatoX",
-  "imagen": "none",
-  "rol": "Presidente"
+  "name": "String",
+  "description": "String",
+  "developerTeam": "{ type: Schema.Types.ObjectId, ref: 'team' }",
+  "files": "[]"
 }
 ```
 
-- Algún detalle lo comentamos
+- El campo projectOwner se obtiene del token del usuario logeado.
+- El array files se inicializa como vació.
 
-## Obtener Partidos
-**Endpoint:** https://2nq4yok6i3.execute-api.us-east-1.amazonaws.com/dev/obtener-partidos
-**GET**
+## Agregar Label
+**Endpoint:** https://expokinal-backend2019.herokuapp.com/api/
+**POST**
 
-- Falta setear configuraciones para angular, por ahora funciona solo asi, devuelve todos los partidos con toda su data
+``` json
+{
+  "name": "name",
+  "color": "color"
+}
+```
+
+- El campo projectOwner se obtiene del token del usuario logeado.
+- El array files se inicializa como vació.
 
 ## Obtener Promesas por Categorias (General)
 **Endpoint:** https://dicc5xf090.execute-api.us-east-1.amazonaws.com/dev/obtener-promesas-por-categoria
