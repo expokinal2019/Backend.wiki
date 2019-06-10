@@ -8,11 +8,8 @@
 
 ``` json
 {
-  "name": "nombre usuario",
-  "username": "username",
   "email": "email",
   "password": "password",
-  "image": "none"
 }
 ```
 
@@ -36,8 +33,7 @@
 {
   "name": "nombre",
   "description": "descripcion",
-  "deadline": "Es de tipo fecha",  
-  "taskOwner": "[{ type: Schema.Types.ObjectId, ref: 'user' }]",
+  "deadline": "Es de tipo fecha", 
   "status": "String",
   "progress": "Number"
 }
