@@ -33,6 +33,7 @@ var userSchema = Schema({
        deadline: Date,
        labels: [{ type: Schema.Types.ObjectId, ref: 'label' }],
        taskOwner: [{ type: Schema.Types.ObjectId, ref: 'user' }],
+       project:[{type: Schema.Types.ObjectId, ref: 'project'}],
        status: String,
        progress: Number
    });
