@@ -37,7 +37,7 @@
 
 ## Editar datos del usuario Logeado
 **Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/users/:id
-**POST**
+**POST** **Requiere Autorizacion**
 
 ``` json
 {
@@ -59,7 +59,7 @@
 
 ## Crear etiqueta
 **Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/labels/
-**POST**
+**POST** **Requiere Autorizacion**
 
 ``` json
 {
@@ -72,13 +72,13 @@
 
 ## Obtener todas las etiqueta
 **Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/labels/
-**Get**
+**Get** **Requiere Autorizacion**
 
 * Este endpoint luego cambiara, las etiquetas solo se podran obtener y crear a nivel de proyecto.
 
 ## Editar etiqueta
 **Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/labels/:id
-**PUT**
+**PUT** **Requiere Autorizacion**
 
 ``` json
 {
@@ -89,7 +89,7 @@
 
 ## Eliminar etiqueta
 **Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/labels/:id
-**DELETE**
+**DELETE** **Requiere Autorizacion**
 
 ## Crear equipo
 **Endpoint:** https://expokinal-backend2019.herokuapp.com/api/v1/teams/
